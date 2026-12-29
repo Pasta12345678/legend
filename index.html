@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111313">
+  <meta name="description" content="Узнай, какой персонаж мифов, фольклора и легенд отражает твою личность.">
+  <title>Отражение легенд — кто ты среди мифов?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="На главную"><span class="brand-mark">✦</span> ОТРАЖЕНИЕ ЛЕГЕНД</a>
+    <span class="top-note">МИФЫ · ФОЛЬКЛОР · СКАЗАНИЯ</span>
+  </header>
+
+  <main>
+    <section class="screen active" id="intro-screen">
+      <div class="hero">
+        <div class="eyebrow"><span></span> АРХИВ НЕИЗВЕСТНЫХ ОБРАЗОВ <span></span></div>
+        <h1>Кем тебя<br><em>запомнит легенда?</em></h1>
+        <p class="hero-copy">За каждой легендой скрывается характер. Ответь на 20 вопросов и узнай, чей образ отражает тебя — от древнего божества до существа городской сказки.</p>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="moon"></div><div class="art-symbol">✧</div>
+          <span class="art-label label-left">ЗАБЫТЫЕ ИМЕНА</span>
+          <span class="art-label label-right">ЖИВЫЕ ЛЕГЕНДЫ</span>
+        </div>
+        <div class="hero-meta"><span>20 ВОПРОСОВ</span><i></i><span>60 ПЕРСОНАЖЕЙ</span><i></i><span>1 ТВОЁ ОТРАЖЕНИЕ</span></div>
+        <button class="primary-btn" id="start-btn">Найти своё отражение <span>↗</span></button>
+        <p class="disclaimer">Развлекательный тест, а не психологическая диагностика.</p>
+      </div>
+    </section>
+
+    <section class="screen quiz-screen" id="quiz-screen">
+      <div class="quiz-top">
+        <div><div class="eyebrow">ТВОЁ ПУТЕШЕСТВИЕ</div><div class="question-count" id="question-count">ВОПРОС 01 / 20</div></div>
+        <button class="text-btn" id="quit-btn">Выйти ×</button>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+      <div class="question-wrap">
+        <div class="question-kicker" id="question-kicker">ГЛАВА I · ВНУТРЕННИЙ МИР</div>
+        <h2 id="question-title"></h2>
+        <p class="question-hint">Выбери вариант, который ближе тебе. Здесь нет правильных ответов.</p>
+        <div class="answers" id="answers"></div>
+      </div>
+      <div class="quiz-bottom"><span>ОТВЕТЫ СОБИРАЮТСЯ В ЕДИНЫЙ ОБРАЗ</span><span id="step-indicator">01 — 20</span></div>
+    </section>
+
+    <section class="screen result-screen" id="result-screen">
+      <div class="result-heading">
+        <div class="eyebrow"><span></span> АРХИВ ПОПОЛНЕН <span></span></div>
+        <h1>Твоё <em>отражение</em></h1>
+        <p>Среди множества историй нашлась та, что перекликается с твоим характером.</p>
+      </div>
+      <article class="result-card" id="result-card">
+        <div class="card-art" id="card-art">
+          <div class="card-topline"><span>ОТРАЖЕНИЕ ЛЕГЕНД</span><span id="card-number">№ 001</span></div>
+          <img class="card-image" id="card-image" src="images/legend-01.svg" alt="Иллюстрация персонажа"><div class="card-sigil" id="card-sigil">✦</div>
+          <div class="card-art-bottom"><span id="card-origin">МИФОЛОГИЯ</span><span>✧</span></div>
+        </div>
+        <div class="card-content">
+          <div class="result-type" id="result-type">МИФОЛОГИЧЕСКИЙ ОБРАЗ</div>
+          <h2 id="result-name"></h2>
+          <p class="result-subtitle" id="result-subtitle"></p>
+          <div class="ornament">✧ ───────── ✧</div>
+          <p class="result-description" id="result-description"></p>
+          <div class="traits" id="result-traits"></div>
+          <div class="result-facts">
+            <div><span>СИМВОЛ</span><strong id="result-symbol"></strong></div>
+            <div><span>АРХЕТИП</span><strong id="result-archetype"></strong></div>
+          </div>
+          <p class="result-quote" id="result-quote"></p>
+          <div class="card-footer">ТВОЯ ИСТОРИЯ — ЧАСТЬ БОЛЬШОЙ ЛЕГЕНДЫ</div>
+        </div>
+      </article>
+      <div class="result-actions">
+        <button class="primary-btn" id="share-btn">Поделиться результатом <span>↗</span></button>
+        <button class="secondary-btn" id="restart-btn">Пройти ещё раз</button>
+      </div>
+      <p class="share-note" id="share-note">Сохрани карточку или отправь результат друзьям.</p>
+    </section>
+  </main>
+  <footer><span>ОТРАЖЕНИЕ ЛЕГЕНД</span><span>У КАЖДОГО ЕСТЬ СВОЯ ИСТОРИЯ</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
